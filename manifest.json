@@ -12,7 +12,8 @@
       ],
       "idPrefixes": [
         "tmdb:",
-        "tt"
+        "tt",
+        "tvdb:"
       ]
     }
   ],
@@ -23,6 +24,7 @@
   "catalogs": [],
   "idPrefixes": [
     "tmdb:",
-    "tt"
+    "tt",
+    "tvdb:"
   ]
 }
