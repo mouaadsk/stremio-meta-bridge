@@ -1,0 +1,28 @@
+{
+  "id": "org.mouaadsk.metabridge",
+  "version": "1.0.0",
+  "name": "Meta Bridge",
+  "description": "Metadata bridge for TMDB-only titles",
+  "resources": [
+    {
+      "name": "meta",
+      "types": [
+        "series",
+        "movie"
+      ],
+      "idPrefixes": [
+        "tmdb:",
+        "tt"
+      ]
+    }
+  ],
+  "types": [
+    "series",
+    "movie"
+  ],
+  "catalogs": [],
+  "idPrefixes": [
+    "tmdb:",
+    "tt"
+  ]
+}
