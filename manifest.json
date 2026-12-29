@@ -5,6 +5,12 @@
   "description": "Metadata bridge for TMDB-only titles",
   "resources": [
     {
+      "name": "catalog",
+      "types": [
+        "series"
+      ]
+    },
+    {
       "name": "meta",
       "types": [
         "series",
@@ -21,7 +27,13 @@
     "series",
     "movie"
   ],
-  "catalogs": [],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "virtual_world_ar",
+      "name": "Virtual World \u2014 Arabic 1080p"
+    }
+  ],
   "idPrefixes": [
     "tmdb:",
     "tt",
